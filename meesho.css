@@ -1,0 +1,364 @@
+* {
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+
+.contranier {
+    width: 100%;
+    height: 140px;
+    /* background-color: red; */
+}
+
+.top {
+    width: 100%;
+    height: 75px;
+    display: flex;
+}
+
+.bottom {
+    width: 100%;
+    height: 50px;
+    display: flex;
+    border-top: solid 1px black;
+    /* background-color: aliceblue; */
+}
+
+ul {
+    display: flex;
+    list-style: none;
+    /* margin-left: 50px; */
+}
+
+li {
+    padding-left: 20px;
+    font-size: 16px;
+    color: rgb(45, 45, 45);
+    font-family: apple-system, "Helvetica Neue", sans-serif, "Mier Book";
+    ;
+    text-transform: capitalize;
+    padding-top: 12px;
+}
+
+.meesho {
+    width: 250px;
+    height: 70px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* background-color: aliceblue; */
+}
+
+.meesho img {
+    width: 170px;
+    height: 60px;
+    /* margin-top: 10px; */
+    /* margin-left: 30px; */
+}
+
+.search {
+    width: 300px;
+    height: 45px;
+    display: flex;
+    /* justify-content: center; */
+    /* align-items: center; */
+    margin-top: 20px;
+    border-radius: 5px;
+    border: solid 1px rgb(172, 172, 172);
+    /* background-color: aliceblue; */
+}
+
+.icon {
+    width: 30px;
+    height: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 20px;
+    padding-left: 10px;
+    color: rgb(58, 58, 58);
+
+}
+
+.input {
+    width: 270px;
+    height: 40px;
+    /* background-color: antiquewhite; */
+}
+
+.input input {
+    width: 268px;
+    height: 40px;
+    outline: none;
+    font-size: 14px;
+    padding-left: 10px;
+    font-family: apple-system, "Helvetica Neue", sans-serif, "Mier Book";
+    border-radius: 0px 10px 10px 0px;
+    border: none;
+}
+
+.become-a-supplier {
+    width: 140px;
+    height: 40px;
+    font-family: apple-system, "Helvetica Neue", sans-serif, "Mier Book";
+    margin-top: 25px;
+    color: rgb(45, 45, 45);
+    border-right: solid 1.5px rgb(143, 143, 143);
+    padding-left: 20px;
+    /* background-color: aqua; */
+}
+
+.investor {
+    width: 140px;
+    height: 40px;
+    /* font-family: "Mier book"; */
+    font-family: apple-system, "Helvetica Neue", sans-serif, "Mier Book";
+    ;
+    margin-top: 25px;
+    color: rgb(45, 45, 45);
+    border-right: solid 1.5px rgb(137, 136, 136);
+    padding-left: 20px;
+}
+
+.proflie {
+    width: 50px;
+    height: 40px;
+    margin-top: 25px;
+    margin-left: 20px;
+}
+
+.user-circle {
+    width: 50px;
+    height: 20px;
+    font-size: 18px;
+    text-align: center;
+    color: rgb(45, 45, 45);
+    /* background-color: aliceblue; */
+}
+
+.text {
+    width: 50px;
+    height: 20px;
+    font-family: apple-system, "Helvetica Neue", sans-serif, "Mier Book";
+    ;
+    font-size: 16px;
+    text-align: center;
+    color: rgb(45, 45, 45);
+    /* background-color: aqua; */
+}
+
+.cart {
+    width: 50px;
+    height: 40px;
+    margin-left: 30px;
+    margin-top: 25px;
+}
+
+@media screen and (max-width:768px) {
+    .contranier {
+        width: 375px;
+        height: 100px;
+
+        /* background-color: rgb(0, 136, 255); */
+    }
+
+    .top {
+        width: 375px;
+        height: 50px;
+        /* margin-left: 5px; */
+        /* background-color: antiquewhite; */
+    }
+
+    .bottom {
+        width: 375px;
+        height: 50px;
+        margin-top: 10px;
+        position: absolute;
+        top: 100px;
+        /* margin-left: 40px; */
+        /* background-color: aqua; */
+    }
+    li {
+        font-size: 11px;
+        /* padding-top: 8px; */
+        /* padding-left: 10px; */
+    }
+
+    .meesho {
+        width: 100px;
+        height: 50px;
+        /* background-color: aquamarine; */
+    }
+
+    .meesho img {
+        width: 80px;
+    }
+
+    .search {
+        width: 350px;
+        height: 50px;
+        display: flex;
+        /* justify-content: center; */
+        align-items: center;
+        position: absolute;
+        top: 35px;
+        /* background-color: blue; */
+    }
+
+    .icon {
+        width: 50px;
+        height: 40px;
+    }
+
+    .input {
+        width: 300px;
+        height: 40px;
+    }
+
+    .input input {
+        font-size: 12px;
+        width: 310px;
+        background: none;
+    }
+
+    .become-a-supplier {
+        width: 90px;
+        height: 50px;
+        margin: 0%;
+        font-size: 13px;
+        padding-top: 10px;
+        /* margin-left: 30px; */
+        /* background-color: blueviolet; */
+    }
+
+    .investor {
+        width: 90px;
+        height: 50px;
+        padding-top: 10px;
+        font-size: 13px;
+        margin: 0;
+        /* background-color: aqua; */
+    }
+
+    .proflie {
+        width: 50px;
+        height: 50px;
+        margin: 0;
+        margin-top: 7px;
+        margin-left:5px;
+        /* background-color: red; */
+    }
+
+    .cart {
+        width: 50px;
+        height: 50px;
+        margin: 0;
+        margin-left: 8px;
+        margin-top: 7px;
+        /* background-color: red; */
+    }
+
+    .user-circle {
+        width: 50px;
+        height: 20px;
+        font-size: 18px;
+        /* text-align: center; */
+        color: rgb(45, 45, 45);
+        /* background-color: aliceblue; */
+    }
+
+    .text {
+        width: 50px;
+        height: 20px;
+        font-family: apple-system, "Helvetica Neue", sans-serif, "Mier Book";
+        font-size: 15px;
+        text-align: center;
+        color: rgb(45, 45, 45);
+        /* background-color: aqua; */
+    }
+}
+@media screen and (min-width:768px) and (max-width:1024px) {
+     
+    .contranier{
+        width: 1024px;
+        height: 130px;
+        /* background-color: rgb(228, 228, 228); */
+     } 
+.top{
+    width: 1024px;
+    height: 70px;
+    /* background-color: antiquewhite; */
+}
+.meesho{
+    width: 200px;
+    height: 70px;
+    /* background-color: aqua; */
+}
+.search{
+    width: 450px;
+    height: 70px;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* background-color: blanchedalmond; */
+}
+.icon{
+    width: 50px;
+    height: 70px;
+    font-size: 30px;
+    /* background-color: blue; */
+}
+.input{
+    width: 400px;
+    height: 70px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* background-color: brown; */
+}
+.input input{
+    width: 400px;
+    height: 60px;
+}
+.become-a-supplier{
+    width: 100px;
+    height: 70px;
+    margin: 0;
+    padding-top: 15px;
+    /* background-color: blueviolet; */
+}
+.investor{
+    width: 100px;
+    height: 70px;
+    margin: 0;
+    padding-top: 15px;
+    /* background-color: aliceblue; */
+}
+.proflie{
+    width: 80px;
+    height: 70px;
+    margin: 0;
+    display: block;
+    /* background-color: aqua; */
+}
+.user-circle{
+    width: 80px;
+    height: 45px;
+    padding-top: 10px;
+    font-size: 30px;
+    /* background-color: brown; */
+}
+.text{
+    width: 80px;
+    height: 25px;
+    font-size: 18px;
+    /* background-color: aqua; */
+}
+.cart{
+    width: 80px;
+    height: 70px;
+    margin: 0;
+    /* background-color: aliceblue; */
+}
+    }
